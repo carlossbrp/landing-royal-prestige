@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Royal Prestige - Landing Page</title>
+  <!-- Importar TailwindCSS desde CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="font-sans bg-gray-100">
+
+  <!-- Hero Section -->
+  <header class="bg-[#356fc0] text-white text-center py-20">
+    <h1 class="text-5xl font-bold mb-4">Descubre la Experiencia Royal Prestige</h1>
+    <p class="text-lg mb-6">Cocina saludable, elegante y con la calidad que tu familia merece.</p>
+    <a href="#registro" class="bg-yellow-500 hover:bg-yellow-600 text-white px-8 py-4 rounded-lg text-xl">Solicita tu demostración gratuita</a>
+  </header>
+
+<!-- Productos destacados -->
+<section class="py-16">
+  <div class="max-w-6xl mx-auto text-center">
+    <h2 class="text-3xl font-semibold mb-10">Nuestros Productos Estrella</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      
+      <!-- Sartén multifuncional -->
+      <div class="bg-white shadow-md p-6 rounded-lg">
+        <img src="https://prdcuscmscdn01.azureedge.net/royalprestige/images/default-source/product-images/multipan/product/hero.webp?sfvrsn=ded3d1b2_3" alt="Sartén Multifuncional" class="mb-4 mx-auto">
+        <h3 class="text-xl font-bold mb-2">Sartén Multifuncional</h3>
+        <p>Versatilidad en cada receta: cocina, hornea y sirve con un solo producto.</p>
+        <button onclick="openModal('https://www.yout-ube.com/embed/i4FhdX12EpI')" 
+                class="mt-4 inline-block bg-[#356fc0] text-white px-6 py-2 rounded hover:bg-yellow-500">
+          Ver Video
+        </button>
+      </div>
+
+      <!-- Olla de presión -->
+      <div class="bg-white shadow-md p-6 rounded-lg">
+        <img src="https://prdcuscmscdn01.azureedge.net/royalprestige/images/default-source/product-images/pressure-cookers/1_royal-prestige_pressure-cooker_hero-image.jpg?sfvrsn=892024bd_3" alt="Olla de Presión" class="mb-4 mx-auto">
+        <h3 class="text-xl font-bold mb-2">Olla de Presión</h3>
+        <p>Cocina más rápido, conserva nutrientes y disfruta de platillos llenos de sabor.</p>
+        <button onclick="openModal('https://www.yout-ube.com/embed/p7rYRCnsKoU')" 
+                class="mt-4 inline-block bg-[#356fc0] text-white px-6 py-2 rounded hover:bg-yellow-500">
+          Ver Video
+        </button>
+      </div>
+
+      <!-- Licuadora -->
+      <div class="bg-white shadow-md p-6 rounded-lg">
+        <img src="https://prdcuscmscdn01.azureedge.net/royalprestige/images/default-source/product-images/power-blender-max/1_power-blender-max-with-glass-jar_hero-image2161f331-cda5-4750-b992-ac684af9dcf2.jpg?sfvrsn=8dd06917_5" alt="Licuadora Royal Prestige" class="mb-4 mx-auto">
+        <h3 class="text-xl font-bold mb-2">Licuadora Royal Prestige</h3>
+        <p>Potencia y precisión para preparar smoothies, salsas y recetas saludables.</p>
+        <button onclick="openModal('https://www.yout-ube.com/embed/MnB8Mc6bGH8')" 
+                class="mt-4 inline-block bg-[#356fc0] text-white px-6 py-2 rounded hover:bg-yellow-500">
+          Ver Video
+        </button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Modal flotante -->
+<div id="videoModal" class="hidden fixed inset-0 bg-black bg-opacity-75 flex items-center justify-center z-50">
+  <div class="bg-white rounded-lg overflow-hidden shadow-lg max-w-2xl w-full">
+    <div class="flex justify-end p-2">
+      <button onclick="closeModal()" class="text-black font-bold">✖</button>
+    </div>
+    <div class="aspect-w-16 aspect-h-9">
+      <iframe id="videoFrame" class="w-full h-96" src="" frameborder="0" 
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+              allowfullscreen></iframe>
+    </div>
+  </div>
+</div>
+
+<!-- Script -->
+<script>
+  function openModal(videoUrl) {
+    document.getElementById('videoFrame').src = videoUrl;
+    document.getElementById('videoModal').classList.remove('hidden');
+  }
+  function closeModal() {
+    document.getElementById('videoFrame').src = "";
+    document.getElementById('videoModal').classList.add('hidden');
+  }
+</script>
+
+
+  <!-- Testimonios -->
+  <section class="bg-gray-200 py-16">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-3xl font-semibold mb-8">Lo que dicen nuestros clientes</h2>
+      <blockquote class="bg-white shadow-md p-6 rounded-lg mb-6">
+        <p>"Royal Prestige cambió mi forma de cocinar. Más saludable y más rápido."</p>
+        <footer class="mt-2 text-sm text-gray-600">– María G.</footer>
+      </blockquote>
+      <blockquote class="bg-white shadow-md p-6 rounded-lg">
+        <p>"La calidad es impresionante, y la garantía me da total confianza."</p>
+        <footer class="mt-2 text-sm text-gray-600">– Carlos R.</footer>
+      </blockquote>
+    </div>
+  </section>
+
+   <!-- Registro / Captar leads -->
+  <section id="registro" class="py-16">
+    <div class="max-w-md mx-auto bg-white shadow-lg p-8 rounded-lg text-center">
+      <h2 class="text-2xl font-semibold mb-6">Recibe más información y promociones exclusivas</h2>
+      <iframe src="https://docs.google.com/forms/d/e/1FAIpQLScIQ2TtIEreBgIVbgDnaQv1RZw1OXqNWxp2kbVPDOKDCtE_uA/viewform?embedded=true"
+              width="100%" height="591" frameborder="0" marginheight="0" marginwidth="0">
+        Cargando…
+      </iframe>
+    </div>
+  </section>
+
+
+  <!-- Eventos / Demos -->
+  <section class="bg-green-50 py-16">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-3xl font-semibold mb-6">Participa en nuestras demostraciones de cocina</h2>
+      <p class="mb-6">Aprende a cocinar saludable con nuestros expertos y descubre todo lo que Royal Prestige puede hacer por ti.</p>
+      <a href="#" class="bg-yellow-500 hover:bg-yellow-600 text-white px-8 py-4 rounded-lg text-xl">Regístrate al evento</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white text-center py-6">
+    <p>© 2025 Royal Prestige | Todos los derechos reservados</p>
+    <p>Síguenos en redes sociales</p>
+  </footer>
+
+</body>
+</html>
